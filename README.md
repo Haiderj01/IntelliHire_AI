@@ -1,4 +1,4 @@
-# IntelliHire AI 🤖
+# IntelliHire AI 
 
 ## AI-Powered Intelligent Interview Assessment Platform
 
@@ -8,9 +8,9 @@ The platform combines **Artificial Intelligence, Large Language Models, and Comp
 
 ---
 
-# 🚀 Features
+# Features
 
-## 🔐 Authentication System
+## Authentication System
 
 - Secure user registration and login
 - JWT-based authentication
@@ -19,7 +19,7 @@ The platform combines **Artificial Intelligence, Large Language Models, and Comp
 
 ---
 
-## 📄 AI Resume Analysis
+## AI Resume Analysis
 
 The system analyzes uploaded resumes and extracts important candidate information.
 
@@ -41,7 +41,7 @@ Resume information is used to generate personalized interview questions.
 
 ---
 
-# 📝 AI Aptitude Assessment
+# AI Aptitude Assessment
 
 The platform includes an AI-generated aptitude test before the interview.
 
@@ -56,7 +56,7 @@ Successful completion allows candidates to proceed to the AI interview.
 
 ---
 
-# 🤖 AI Interview System
+# AI Interview System
 
 IntelliHire AI conducts a complete automated interview using AI.
 
@@ -99,7 +99,7 @@ Expert
 
 ---
 
-# 👁️ AI Face Detection & Interview Monitoring
+# AI Face Detection & Interview Monitoring
 
 The system includes computer vision-based monitoring using:
 
@@ -144,7 +144,7 @@ Pause Interview
 
 ---
 
-# 📊 AI Interview Report Generation
+# AI Interview Report Generation
 
 After completing the interview, the system generates an AI-powered report.
 
@@ -161,7 +161,7 @@ The report contains:
 
 ---
 
-# 🏗️ System Architecture
+# System Architecture
 
 ```
                  Candidate
@@ -198,7 +198,7 @@ The report contains:
 
 ---
 
-# 🛠️ Tech Stack
+# Tech Stack
 
 ## Frontend
 
@@ -239,7 +239,7 @@ The report contains:
 
 ---
 
-# 📂 Project Structure
+# Project Structure
 
 ```
 IntelliHire_AI/
@@ -272,7 +272,7 @@ IntelliHire_AI/
 
 ---
 
-# ⚙️ Installation & Setup
+# Installation & Setup
 
 ## 1. Clone Repository
 
@@ -350,7 +350,7 @@ http://localhost:5173
 
 ---
 
-# 🔄 AI Workflow
+# AI Workflow
 
 ```
 Candidate Registration
@@ -379,7 +379,7 @@ AI Generated Report
 
 ---
 
-# 🌟 Key Highlights
+# Key Highlights
 
 ✅ AI-driven interview automation  
 ✅ Resume-based personalized questions  
@@ -390,7 +390,7 @@ AI Generated Report
 
 ---
 
-# 🔮 Future Enhancements
+# Future Enhancements
 
 - Voice-based AI interviews
 - Advanced emotion analysis
@@ -402,7 +402,7 @@ AI Generated Report
 
 ---
 
-# 👨‍💻 Author
+# Author
 
 **Haider Jhalodwala**
 
@@ -415,6 +415,6 @@ https://github.com/Haiderj01
 
 ---
 
-# 📄 License
+# License
 
 This project is developed for educational and academic purposes.
