@@ -4,7 +4,7 @@
 
 IntelliHire AI is an AI-based interview platform that automates the recruitment and assessment process. The system conducts intelligent interviews, analyzes candidate responses, monitors candidates using face detection, and generates detailed AI-powered performance reports.
 
-The platform combines **Artificial Intelligence, Large Language Models, and Computer Vision** to provide a realistic interview experience and assist recruiters in evaluating candidates efficiently.
+The platform combines **Artificial Intelligence and Large Language Models** to provide a realistic interview experience and assist recruiters in evaluating candidates efficiently.
 
 ---
 
