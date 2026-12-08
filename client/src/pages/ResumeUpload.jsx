@@ -18,7 +18,7 @@ export default function ResumeUpload({ name, onParsed, onLogout }) {
     const form = new FormData();
     form.append('resume', file);
     try {
-      const { data } = await api.post('/resume/upload', form, { headers: { 'Content-Type': 'multipart/form-data' } });
+      const { data } = await api.post('/api/resume/upload', form, { headers: { 'Content-Type': 'multipart/form-data' } });
       setSummary(data.resumeSummary); setStatus('done');
     } catch (err) {
       setError(err.response?.data?.error || 'Upload failed. Please try again.'); setStatus('error');

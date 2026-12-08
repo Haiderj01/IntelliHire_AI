@@ -122,7 +122,7 @@ export default function Interview({ domain, onFinished }) {
     if (wait > 0) await sleep(wait);
     try {
       lastReqRef.current = Date.now();
-      const { data } = await api.post('/interview/next', { domain, history, questionNumber: n });
+      const { data } = await api.post('/api/interview/next', { domain, history, questionNumber: n });
       if (endedRef.current) return;
       qNumRef.current = n; setQNum(n);
       setChat([...history, { role: 'ai', text: data.text }]);
@@ -178,7 +178,7 @@ export default function Interview({ domain, onFinished }) {
     const durationSeconds = Math.round((Date.now() - startTimeRef.current) / 1000);
     const proctoring = { strikes: strikesRef.current, terminated };
     try {
-      const { data } = await api.post('/interview/finish', { domain, history: chatRef.current, durationSeconds, proctoring });
+      const { data } = await api.post('/api/interview/finish', { domain, history: chatRef.current, durationSeconds, proctoring });
       onFinished(data.report, { domain, durationSeconds, history: chatRef.current, proctoring });
     } catch (err) {
       endedRef.current = false; phaseRef.current = 'error'; setPhase('error');
