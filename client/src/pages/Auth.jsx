@@ -53,15 +53,15 @@ export default function Auth({ onAuthenticated }) {
     setError(''); setInfo(''); setLoading(true);
     try {
       if (mode === 'register') {
-        const { data } = await api.post('/api/register', form);
+        const { data } = await api.post('/register', form);
         setPendingEmail(data.email); setCooldown(60);
         setInfo(data.devMode ? 'Mail server not configured — the code was printed in the server console (dev mode).' : `We sent a 6-digit code to ${data.email}.`);
         setMode('verify');
       } else if (mode === 'login') {
-        const { data } = await api.post('/api/login', { email: form.email, password: form.password });
+        const { data } = await api.post('/login', { email: form.email, password: form.password });
         onAuthenticated(data);
       } else {
-        const { data } = await api.post('/api/verify-email', { email: pendingEmail, otp });
+        const { data } = await api.post('/verify-email', { email: pendingEmail, otp });
         onAuthenticated(data);
       }
     } catch (err) {
@@ -75,7 +75,7 @@ export default function Auth({ onAuthenticated }) {
 
   const resend = async () => {
     setError(''); setInfo('');
-    try { await api.post('/api/resend-otp', { email: pendingEmail }); setCooldown(60); setInfo('A new code is on its way.'); }
+    try { await api.post('/resend-otp', { email: pendingEmail }); setCooldown(60); setInfo('A new code is on its way.'); }
     catch (err) { setError(err?.response?.data?.error || 'Could not resend the code.'); setCooldown(err?.response?.data?.cooldown || 0); }
   };
 

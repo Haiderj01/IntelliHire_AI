@@ -47,7 +47,7 @@ export default function Aptitude({ name, onPassed, onBack, onLogout }) {
   const start = async () => {
     setError(''); setBusy(true);
     try {
-      const { data } = await api.post('/api/aptitude/start');
+      const { data } = await api.post('/aptitude/start');
       setQuestions(data.questions); setAnswers(Array(data.questions.length).fill(null));
       setIdx(0); setTimeLeft(data.timeLimitSec); setPassMark(data.passMark);
       submittingRef.current = false; setStage('running');
